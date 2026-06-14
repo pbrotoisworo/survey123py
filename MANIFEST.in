@@ -1,0 +1,4 @@
+include README.md
+include requirements.txt
+recursive-include survey123py/template *.json *.xlsx
+recursive-include survey123py/docs/img *.png
